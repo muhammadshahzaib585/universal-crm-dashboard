@@ -41,7 +41,7 @@ export function RevenueChart() {
                   fontWeight: 600,
                   color: '#0f172a'
                 }}
-                formatter={(value: number) => [`$${value}`, 'Revenue']}
+                formatter={(value: any) => [`$${value}`, 'Revenue']}
               />
               <Area 
                 type="monotone" 
